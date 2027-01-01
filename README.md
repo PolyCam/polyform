@@ -93,7 +93,7 @@ This directory contains the undistorted images that are computed during the pose
 
 This directory includes the `camera.json` files that hold the camera intrinsics and extrinsics, as well as the image `width`, `height` and a `blur_score` for the image, where a lower score means more blur.
 
-The `t_ij` element of the transform matrix is in row-major order, so `i` is the row and `j` is the column. We omit the last row becuase it is simply `[0, 0, 0, 1]`.
+The `t_ij` element of the transform matrix is in row-major order, so `i` is the row and `j` is the column. We omit the last row because it is simply `[0, 0, 0, 1]`.
 
 **NOTE:** The coordinate system of the camera poses follows the ARKit gravity aligned convention which you can read about [here](https://developer.apple.com/documentation/arkit/arconfiguration/worldalignment/gravity). In short, this is a right-handed coordinate system where the `+Y axis` points up, and `-Z axis` points in the direction that the camera was pointing when the session started, and perpendicular to gravity. Note: depending on the coordinate system convention of your downstream application you might have to apply an additional rotation to the camera transform to get the conventions to match.
 
